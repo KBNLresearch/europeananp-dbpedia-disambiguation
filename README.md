@@ -1,3 +1,10 @@
+## Migration notice
+
+This repository has moved to Codeberg. 
+
+<https://codeberg.org/KBNLresearch/europeananp-dbpedia-disambiguation>
+
+
 # Entity disambiguation for [Europeana Newspapers](http://www.europeana-newspapers.eu/)
 
 A simple Python library and webservice, that allows named entity disambiguation against a label database. 
